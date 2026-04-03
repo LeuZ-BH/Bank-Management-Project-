@@ -1,3 +1,5 @@
+-- Must Create a Database before using it for making tables ---
+
 USE bankingdb;
 
 
