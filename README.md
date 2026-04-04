@@ -115,6 +115,6 @@ These are the natural next steps if the project were to grow.
 
 ---
 
-## Why I built this
+## Why wrote this code
 
-Most beginner Java projects stop at the "in-memory" stage — you write a banking system with a `HashMap` and it works until you press stop. The actual interesting problem is making data survive. JDBC felt like the right bridge to cross that gap, and SQL transactions were the part that made the transfer logic feel real rather than just simulated. That's what this project is really about.
+A Java projects stop at the "in-memory" stage — you write a banking system with a `HashMap` and it works until you press stop. The actual interesting problem is making data survive. JDBC felt like the right bridge to cross that gap, and SQL transactions were the part that made the transfer logic feel real rather than just simulated. That's what this project is really about.
